@@ -1,0 +1,14 @@
+Document Scanner — original application code by Ammar.
+
+This project uses the following open-source libraries. No upstream
+code was copied; the scanner, CLI, tests and demo fixture are original
+code written on top of these libraries.
+
+- OpenCV — Apache License 2.0
+  https://opencv.org/  |  License: https://opencv.org/license/
+- NumPy — BSD 3-Clause License
+  https://numpy.org/
+- Pillow — MIT-CMU License
+  https://python-pillow.org/
+
+This project's own code is licensed under the MIT License (see LICENSE).
