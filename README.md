@@ -12,7 +12,7 @@ grayscale, or colour.
 
 Built by **Ammar Studio** — AI engineering student, Egypt.
 [GitHub](https://github.com/marbdalftah72-spec) ·
-[LinkedIn](https://www.linkedin.com/in/ammar-abdelfttah-4279b0325/)
+[LinkedIn](https://www.linkedin.com/in/ammar-abdelfattah-ai/)
 
 ---
 
